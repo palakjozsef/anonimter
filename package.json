@@ -1,5 +1,6 @@
 {
-  "name": "anonimter",
+  import * as React from 'react';
+import { useState, useEffect } from 'react';
   "version": "1.0.0",
   "private": true,
   "dependencies": {
